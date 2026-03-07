@@ -1,15 +1,15 @@
 Summary:	Test utilities for OpenTelemetry unit tests
 Summary(pl.UTF-8):	Narzędzia testowe dla testów jednostkowych OpenTelemetry
 Name:		python3-opentelemetry-test-utils
-%define	subver	b1
+%define	subver	b0
 %define	rel	1
-Version:	0.60
+Version:	0.61
 Release:	0.%{subver}.%{rel}
 License:	Apache v2.0
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/opentelemetry-test-utils/
 Source0:	https://files.pythonhosted.org/packages/source/o/opentelemetry-test-utils/opentelemetry_test_utils-%{version}%{subver}.tar.gz
-# Source0-md5:	a3a0831ccb6cb8d649f99230dd27a3d0
+# Source0-md5:	008cd3b499068a21ee462e8e87c7d366
 URL:		https://pypi.org/project/opentelemetry-test-utils/
 BuildRequires:	python3-build
 BuildRequires:	python3-hatchling
